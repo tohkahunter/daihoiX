@@ -1,0 +1,7 @@
+Đặt ảnh hero/banner vào đây!
+
+Tên file:
+- hero-banner.jpg (Banner chính trang chủ, 1920x1080px)
+- daihoi-logo.png (Logo Đại hội X, nếu có)
+
+Xem hướng dẫn trong: QUICK_START_THEM_ANH.md

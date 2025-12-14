@@ -1,0 +1,12 @@
+Đặt video vào đây!
+
+Tên file:
+- hero-bg.mp4 (Video background trang chủ)
+
+Yêu cầu:
+- Format: MP4 (H.264)
+- Kích thước: 1920x1080px
+- Dung lượng: < 10MB
+- Thời lượng: 10-30 giây (loop)
+
+Xem hướng dẫn trong: QUICK_START_THEM_ANH.md

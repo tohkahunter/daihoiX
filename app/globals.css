@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #DA251D;
+  --primary-light: #E84C45;
+  --primary-dark: #B81E17;
+  --gold: #FFD700;
+  --gold-light: #FFE55C;
+  --gold-dark: #D4AF37;
+  --paper: #F5F1E8;
+  --ink: #2C1810;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  background: linear-gradient(135deg, #F5F1E8 0%, #FFF8F0 100%);
+  color: var(--ink);
+  min-height: 100vh;
+}
+
+/* Star decorations */
+.star-pattern {
+  position: relative;
+}
+
+.star-pattern::before {
+  content: '★';
+  position: absolute;
+  color: var(--gold);
+  opacity: 0.1;
+  font-size: 200px;
+  pointer-events: none;
+}
+
+/* Smooth transitions */
+* {
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--paper);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-dark);
+}

@@ -1,0 +1,12 @@
+Đặt ảnh timeline vào đây!
+
+Tên file phải khớp với ID trong data/timeline.ts:
+- vn-2.jpg (Đại hội X)
+- vn-3.jpg (WTO)
+- vn-4.jpg (APEC 2006)
+- world-5.jpg (Khủng hoảng 2008)
+- ... và các file khác
+
+Xem danh sách đầy đủ trong:
+- QUICK_START_THEM_ANH.md
+- CAC_ANH_CAN_TIM.md
